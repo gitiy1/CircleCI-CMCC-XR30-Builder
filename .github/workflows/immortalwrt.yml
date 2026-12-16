@@ -23,7 +23,8 @@ env:
 
 jobs:
     ImmortalWrt-Builder:
-        runs-on: ubuntu-latest
+        # ImmortalWrt's init_build_environment.sh supports noble but rejects resolute.
+        runs-on: ubuntu-24.04
 
         steps:
             - name: Checkout
